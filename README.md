@@ -13,3 +13,14 @@ These tools allow users to update their Atari+ game consoles with the latest fir
 This software supports Windows 10 and Windows 11.  It requires UCRT and support on older versions of Windows is untested.
 
 Windows requires a driver, and no drivers are provided.  The Dumper portion of the update will used the built-in Windows HID driver.  For the main system/emulator update, this software is designed to be compatible with the official Atari/WinUSB driver.  So if you have ever successfully used the "official" Windows firmware tool on your machine then you likely have a working driver already.  This software is also designed to work with the older Rockchip driver (installed via Rockchip Driver Assistant utility).  It has been tested with version 5.12.  You could also install a WinUSB driver via Zadig, but this has not been tested.
+
+
+---
+
+*Images and text Copyright &copy; 2026 by lightsixer.*
+
+*Atari&reg; and the Atari logo are trademarks of Atari Interactive, Inc.*
+
+*Pac-Man&reg; and the Pac-Man logo are trademarks of Bandai Namco Entertainment Inc.*
+
+*All other trademarks are the property of their respective owners.*
