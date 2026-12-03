@@ -1,6 +1,6 @@
 # Atari-Plus-Update-Tools-for-Windows
 
-This is the public binary releases repository for the custom Atari+ firmware update tools for Windows.  These tools are Windows ports or macOS and Linux versions previously released:
+This is the public binary releases repository for the custom Atari+ firmware update tools for Windows.  These tools are Windows ports of macOS and Linux versions previously released:
 
 [Atari+ Firmware Update Tool for macOS](https://github.com/lightsixer/Atari-Plus-Update-Tools-for-macOS)
 
