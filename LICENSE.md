@@ -2,7 +2,7 @@
 
 ### (aka Atari 2600+/7800+/2600+ Pac-Man Edition Update Tool for Linux, ###
 ### aka Atari 2600+/7800+/2600+ Pac-Man Edition Update Tool for macOS, ###
-### aka Atari 2600+/7800+/2600+ Pac-Man Edition Update Tool for Windows) ###
+### aka Atari 2600+/7800+/2600+ Pac-Man Edition Custom Update Tool for Windows) ###
 
 Copyright &copy; 2026 Brad Davis (aka Brad_from_the_80s, aka lightsixer).
 
