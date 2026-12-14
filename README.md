@@ -8,6 +8,8 @@ This is the public binary releases repository for the custom Atari+ firmware upd
 
 This software allow users to update their Atari+ game consoles with the latest firmware.  This software is designed to install identical firmware to that provided by the official Windows update tools while also preserving and migrating any user save data (High Score Cart, SaveKey) during the update procedure.  These save data and other features will still need to be re-enabled in the service menu after the update.
 
+You can read this software's license terms [HERE](https://github.com/lightsixer/Atari-Plus-Update-Tools-for-Windows/blob/main/LICENSE.md)
+
 **DISCLAIMER:** *This software is considered beta and is experimental.  While effort has been made to ensure the software is reasonably correct, robust and responsive, it may still contain bugs or may not be fully hardened for all unanticipated issues and failures.  You assume some risk using this software to update your Atari+ console, including potential data loss or an inoperable console device.*
 
 This software supports Windows 10 and Windows 11.  It requires UCRT and support on older versions of Windows is untested.
